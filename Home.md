@@ -1,5 +1,5 @@
 Welcome to the CodeChallenger wiki!
-This is raw solution for code challenger . It is fun, refresh object oriented programing in python. Thank you!
+This is raw solution for code challenger[CodeChallenger](https://github.com/happysunshine88/CodeChallenger/blob/master/challenger.txt) . It is fun, refresh object oriented programing in python. Thank you!
 
 # What I finished:
 1. function code for make the move.[RawFunction](https://github.com/happysunshine88/CodeChallenger/blob/master/input.py)
