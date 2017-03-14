@@ -2,7 +2,7 @@ Welcome to the CodeChallenger wiki!
 This is raw solution for code challenger. It is fun, refresh object oriented programing in python. Thank you!
 
 # What I finished:
-1. function code for make the move.
+1. function code for make the move.[RawFunction](https://github.com/happysunshine88/CodeChallenger/blob/master/input.py)
 2. basic test passed for provided 2 test cases.
 
 # What I did not finished:
