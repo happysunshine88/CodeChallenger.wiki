@@ -1,0 +1,13 @@
+Welcome to the CodeChallenger wiki!
+This is raw solution for code challenger. It is fun, refresh object oriented programing in python. Thank you!
+
+# What I finished:
+1. function code for make the move.
+2. basic test passed for provided 2 test cases.
+
+# What I did not finished:
+1. boundary check, in this case (5,5), should be the first line of input.
+2. wrap input from file.
+3. negative path handling 
+
+# Time used in this challenge. (2 hours, after dinner: 7:00pm ~ 9:30 pm)
