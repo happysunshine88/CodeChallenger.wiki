@@ -5,7 +5,7 @@ This is raw solution for code challenger[CodeChallenger](https://github.com/happ
 1. function code for make the move.[RawFunction](https://github.com/happysunshine88/CodeChallenger/blob/master/input.py)
 2. basic test passed for provided 2 test cases.[CodeTest](https://github.com/happysunshine88/CodeChallenger/blob/master/test_cases.txt)
 
-# What I did not finished:
+# What I did not finish:
 1. boundary check, in this case (5,5), should be the first line of input.
 2. wrap input from file.
 3. negative path handling 
