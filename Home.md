@@ -3,7 +3,7 @@ This is raw solution for code challenger. It is fun, refresh object oriented pro
 
 # What I finished:
 1. function code for make the move.[RawFunction](https://github.com/happysunshine88/CodeChallenger/blob/master/input.py)
-2. basic test passed for provided 2 test cases.
+2. basic test passed for provided 2 test cases.[CodeTest](https://github.com/happysunshine88/CodeChallenger/blob/master/test_cases.txt)
 
 # What I did not finished:
 1. boundary check, in this case (5,5), should be the first line of input.
