@@ -10,4 +10,4 @@ This is raw solution for code challenger[CodeChallenger](https://github.com/happ
 2. wrap input from file.
 3. negative path handling 
 
-# Time used in this challenge. (2 hours, after dinner: 7:00pm ~ 9:30 pm)
+# Time used in this challenge. (2 and half hours, after dinner: 7:00pm ~ 9:30 pm)
